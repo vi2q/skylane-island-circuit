@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover.png", "query": "?shot=cover" },
+  { "name": "2-cockpit.png", "query": "?shot=cockpit" },
+  { "name": "3-landing.png", "query": "?shot=landing" },
+  { "name": "4-golden.png", "query": "?shot=golden" }
+]
